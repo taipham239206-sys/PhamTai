@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trống Đồng Đông Sơn</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- INTRO VIDEO -->
+    <video id="introVideo" class="active" src="intro.mp4" autoplay muted loop></video>
+
+    <!-- ÂM THANH TRỐNG -->
+    <audio id="drumSound" src="dong.mp3"></audio>
+
+    <!-- TITLE -->
+    <div id="title">TRỐNG ĐỒNG ĐÔNG SƠN</div>
+
+    <!-- MENU CHỌN NGÔN NGỮ -->
+    <div id="languageMenu">
+        <div class="btn" onclick="playPresentation('55s.mp4')">Thuyết trình tiếng Việt</div>
+        <div class="btn" onclick="playPresentation('55sTA.mp4')">Presentation in English</div>
+    </div>
+
+    <!-- VIDEO THUYẾT TRÌNH -->
+    <video id="presentationVideo"></video>
+
+    <script src="script.js"></script>
+</body>
+</html>
